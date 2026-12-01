@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this text, please cite it as below, and cite the original book as well."
+title: "The Canons and Decrees of the Council of Trent (tr. J. Waterworth, 1848): a corrected text from the scans"
+type: dataset
+authors:
+  - family-names: McAlorum
+    given-names: Andrew
+    orcid: "https://orcid.org/0009-0001-0877-2043"
+license: CC0-1.0
+repository-code: "https://github.com/ajmc/council-of-trent-waterworth"
+url: "https://wayofsaints.com"
+keywords:
+  - Catholic
+  - Council of Trent
+  - transcription
+  - OCR
+  - public domain
+  - digital humanities
