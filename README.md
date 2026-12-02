@@ -1,5 +1,7 @@
 # The Canons and Decrees of the Council of Trent (Waterworth translation, 1848): a corrected text from the scans
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762097.svg)](https://doi.org/10.5281/zenodo.24762097)
+
 Every session, decree, chapter and canon of the Council of Trent (1545–1563), with the Bull of Indiction and Pius IV's Bull of Confirmation, in the English translation by J. Waterworth. Waterworth's is the translation most often quoted in English, and the one reprinted in later collections such as *Dogmatic Canons and Decrees* (1912).
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com), where it can be read a session at a time.
@@ -80,7 +82,7 @@ This is a rough upper bound on the errors: it also counts British spellings, old
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762097](https://doi.org/10.5281/zenodo.24762097), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762098](https://doi.org/10.5281/zenodo.24762098)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
