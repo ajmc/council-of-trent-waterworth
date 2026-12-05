@@ -80,6 +80,11 @@ This is a rough upper bound on the errors: it also counts British spellings, old
 - **Waterworth's *History of the Council* and the lists of prelates present are not included.**
 - Page numbers are not recorded.
 
+## Versions
+
+- **v0.2** (December 2026): 11 footnotes that had run into the text as paragraphs of bare citations were removed, and any sentence a note split across a page was joined again.
+- **v0.1** (December 2026): first release.
+
 ## How to cite
 
 Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762097](https://doi.org/10.5281/zenodo.24762097), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762098](https://doi.org/10.5281/zenodo.24762098)). Please cite the original book as
